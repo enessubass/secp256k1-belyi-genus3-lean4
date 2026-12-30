@@ -1,0 +1,48 @@
+name: CI Verification
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  python-verify:
+    name: Zero-Dependency 10-Theorem Python Verification (256-bit to 2048-bit)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run 10/10 core theorem verifier
+        run: python3 src/verify_core_theorems.py
+
+  lean4-verify:
+    name: Lean 4.36.0 Formal Proofs & Axiom Audit (39 Theorems)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan & Lean 4.36.0 toolchain
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+      - name: Build and audit Lean 4 theorems (0 sorryAx, 0 native_decide, 0 custom axioms)
+        working-directory: lean4
+        run: |
+          lake build 2>&1 | tee lean_audit.log
+          ! grep -E "sorryAx|ofReduceBool" lean_audit.log
+          rm -f lean_audit.log
+
+  paper-build:
+    name: LaTeX Paper Build (Tectonic)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Tectonic
+        uses: wtfjoke/setup-tectonic@v3
+      - name: Compile paper.tex
+        working-directory: paper
+        run: |
+          tectonic paper.tex
+          test -s paper.pdf

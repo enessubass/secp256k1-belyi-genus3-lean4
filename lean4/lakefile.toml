@@ -1,0 +1,12 @@
+name = "secp256k1_belyi_genus3_lean4"
+version = "1.0.0"
+defaultTargets = ["BelyiAmicableCore", "FermatImpossibility", "AuditAxioms"]
+
+[[lean_lib]]
+name = "BelyiAmicableCore"
+
+[[lean_lib]]
+name = "FermatImpossibility"
+
+[[lean_lib]]
+name = "AuditAxioms"

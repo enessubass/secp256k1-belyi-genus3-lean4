@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, Lean 4 proofs, or paper, please cite it as below."
+title: "Belyi-Lattes Arithmetic Dynamics, Smooth Genus-3 Covers, 18-Term j=0 Semaev f4, and Machine-Verified Barrier Theorems on the Self-Amicable secp256k1/secq256k1 Cycle"
+authors:
+  - family-names: "Subas"
+    given-names: "Enes"
+    orcid: "https://orcid.org/0009-0002-0360-1517"
+date-released: "2026-12-31"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/enessubass/secp256k1-belyi-genus3-lean4"

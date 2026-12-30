@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+lean4/.lake/
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc

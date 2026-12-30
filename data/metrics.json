@@ -1,0 +1,71 @@
+{
+  "suite": "secp256k1-belyi-genus3-lean4",
+  "python_theorems_passed": 10,
+  "python_theorems_total": 10,
+  "lean4_toolchain": "leanprover/lean4:v4.36.0",
+  "lean4_theorems_total": 44,
+  "lean4_sorry_count": 0,
+  "total_elapsed_s": 1.0528,
+  "results": [
+    {
+      "theorem": "T1. Self-Amicable & varpi = pi + 1",
+      "status": "PASS",
+      "detail": "PASS (N(pi)=P, N(pi+1)=N, |E_7(F_p)|=N, |E_7(F_n)|=P EXACT!)",
+      "elapsed_s": 0.0195
+    },
+    {
+      "theorem": "T2. Universal ODE & Phase-Space",
+      "status": "PASS",
+      "detail": "PASS (15/15: y'y''+(1/3)yy'''=1, x(2P)=x-yy'', karekoksuz (y',y'')->(x,y) EXACT!)",
+      "elapsed_s": 0.0022
+    },
+    {
+      "theorem": "T3. Belyi Semigroup & Order-Free Inv",
+      "status": "PASS",
+      "detail": "PASS (10/10: L_2, L_s3, L_a7 %100 EXACT & mertebesiz tekil 1-kok geri-bolme!)",
+      "elapsed_s": 0.614
+    },
+    {
+      "theorem": "T4. Pole-Period2 Identity",
+      "status": "PASS",
+      "detail": "PASS (L_2 & L_s3 ortak 2-periyot (u_a, u_b) == ker(3 - phi_2) kutup kokleri EXACT!)",
+      "elapsed_s": 0.0001
+    },
+    {
+      "theorem": "T5. 18-Term j=0 Semaev f_4",
+      "status": "PASS",
+      "detail": "PASS (25/25 gercek 256-bit dortlude 18-terimli j=0 Semaev f_4 == 0 EXACT!)",
+      "elapsed_s": 0.1078
+    },
+    {
+      "theorem": "T6. 256-bit Z[omega] Voronoi Lift",
+      "status": "PASS",
+      "detail": "PASS (25/25: Z[omega] lifti ~379 bit [2.01x kucuk] & GLV-6 tek-egri kapanisi EXACT!)",
+      "elapsed_s": 0.0013
+    },
+    {
+      "theorem": "T7. Genus-3 Quartic Cover C_3",
+      "status": "PASS",
+      "detail": "PASS (25/25: G_secp ve tum +-P noktalari Genus-3 C_3: Y^4=X^3+7 uzerine EXACT kalkar!)",
+      "elapsed_s": 0.008
+    },
+    {
+      "theorem": "T8. 2048-bit Formal Group Log",
+      "status": "PASS",
+      "detail": "PASS (2.048-bit mod p^8: (t(2R)-2t)/t^7 == -378 & log(t)=t+3t^7 EXACT!)",
+      "elapsed_s": 0.0006
+    },
+    {
+      "theorem": "T9. 1024-bit Hensel & Belyi-Buium",
+      "status": "PASS",
+      "detail": "PASS (5/5: 1.024-bit Hensel L_2^-1 & Belyi-Buium delta_p(L_2) zincir kurali EXACT!)",
+      "elapsed_s": 0.2963
+    },
+    {
+      "theorem": "T10. Genus-3 L_{A_2} Supersingular",
+      "status": "PASS",
+      "detail": "PASS (p=19,31,43 x B=1,7 EXACT; 256-bit secp256k1 L_{A_2}(T)=1+P*T^2+P^2*T^4!)",
+      "elapsed_s": 0.0025
+    }
+  ]
+}
