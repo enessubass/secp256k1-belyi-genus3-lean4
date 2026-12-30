@@ -26,8 +26,15 @@ On the $j$-invariant $0$ Mordell curve `secp256k1` ($E_7(\mathbb{F}_p): y^2 = x^
 2. **Smooth Genus-3 Plane Quartic $C_3: Y^4 = X^3 + B \to E_B$ & Exact 768-Bit Jacobian Order:**
    - For the superelliptic cover family $C_{2k}: Y^{2k} = X^3 + B \to E_B$, the exact Riemann–Hurwitz genus formula $g(C_{2k}) = \frac{4k - 1 - \gcd(k, 3)}{2}$ is formally proved for **all $k \ge 1$** in Lean 4.
    - For every prime $p \equiv 7 \pmod{12}$ and $B \in \mathbb{F}_p^\times$ (`60/60` exact across 10 primes $\times$ 6 values of $B$), $\mathrm{Jac}(C_3) \sim E_B^{\text{ord}} \times A_2^{\text{ss}}$ has mixed $p$-rank $1$ with supersingular complementary factor:
-     $$L_{A_2}(T) = \begin{cases} (1 - p T^2)^2, & B^{(p-1)/3} \equiv 1 \pmod p, \\ 1 + p T^2 + p^2 T^4, & B^{(p-1)/3} \not\equiv 1 \pmod p. \end{cases}$$
-   - For real 256-bit `secp256k1` ($7^{(p-1)/3} \not\equiv 1$), $\#C_3(\mathbb{F}_p) = n$, $G$ lifts directly via $+y_G$ (`genus3_G_lift_exact` in Lean 4), and the exact 768-bit Jacobian order is $|\mathrm{Jac}(C_3)(\mathbb{F}_p)| = n \cdot (p^2 + p + 1)$.
+
+     ```math
+     L_{A_2}(T) = \begin{cases}
+       (1 - p T^2)^2, & B^{(p-1)/3} \equiv 1 \pmod p, \\
+       1 + p T^2 + p^2 T^4, & B^{(p-1)/3} \not\equiv 1 \pmod p.
+     \end{cases}
+     ```
+
+   - For real 256-bit `secp256k1` ($7^{(p-1)/3} \not\equiv 1$), $|C_3(\mathbb{F}_p)| = n$, $G$ lifts directly via $+y_G$ (`genus3_G_lift_exact` in Lean 4), and the exact 768-bit Jacobian order is $|\mathrm{Jac}(C_3)(\mathbb{F}_p)| = n \cdot (p^2 + p + 1)$.
 
 3. **Symbolic 18-Term $j=0$ Semaev $f_4$, Universal Elliptic ODE, & $p$-Adic Tower (512–2,048-bit):**
    - **Full Symbolic Lean 4 Proof (`semaev_f4_exact_18terms`):** For **all** $x_1, x_2, x_3, x_4, B \in \mathbb{Z}$, the degree-12 Sylvester resultant $\operatorname{Res}_x(f_3(x_1,x_2,x), f_3(x_3,x_4,x))$ equals an exact 18-term weight-12 symmetric polynomial whose $B^0$ block collapses to $(e_3^2 - 4 e_2 e_4)^2 - 64 e_4^3$.
