@@ -19,7 +19,7 @@ jobs:
         run: python3 src/verify_core_theorems.py
 
   lean4-verify:
-    name: Lean 4.36.0 Formal Proofs & Axiom Audit (39 Theorems)
+    name: Lean 4.36.0 Formal Proofs & Axiom Audit (44 Theorems)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

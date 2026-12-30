@@ -1,5 +1,6 @@
 # Belyi–Lattès Dynamics, Smooth Genus-3 Covers, 18-Term $j=0$ Semaev $f_4$, and Machine-Verified Barriers on `secp256k1` / `secq256k1`
 
+[![CI](https://github.com/enessubass/secp256k1-belyi-genus3-lean4/actions/workflows/ci.yml/badge.svg)](https://github.com/enessubass/secp256k1-belyi-genus3-lean4/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Lean 4.36.0](https://img.shields.io/badge/Lean-4.36.0%20(44%20theorems%2C%200%20sorry)-brightgreen.svg)](lean4/AuditAxioms.lean)
 [![Python](https://img.shields.io/badge/Python-3.12%20Zero--Dep%2010%2F10-orange.svg)](src/verify_core_theorems.py)
